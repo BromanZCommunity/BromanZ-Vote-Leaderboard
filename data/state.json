@@ -3,12 +3,12 @@
   "current_snapshot": [
     {
       "playername": "DARVIN",
-      "votes": 88,
+      "votes": 90,
       "position": 1
     },
     {
       "playername": "outlander",
-      "votes": 56,
+      "votes": 57,
       "position": 2
     },
     {
@@ -18,7 +18,7 @@
     },
     {
       "playername": "Strigo",
-      "votes": 45,
+      "votes": 46,
       "position": 4
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "playername": "Acki",
-      "votes": 32,
+      "votes": 33,
       "position": 6
     },
     {
@@ -140,5 +140,5 @@
   ],
   "current_message_id": "1551695390657749144",
   "previous_message_id": "1551704906409447445",
-  "last_updated": "2026-11-28T14:41:15.751976+01:00"
+  "last_updated": "2026-11-28T22:25:06.104031+01:00"
 }
