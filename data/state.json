@@ -1,135 +1,20 @@
 {
-  "current_month": "2026-11",
+  "current_month": "2026-12",
   "current_snapshot": [
     {
-      "playername": "DARVIN",
-      "votes": 99,
+      "playername": "Abusarah",
+      "votes": 1,
       "position": 1
     },
     {
-      "playername": "outlander",
-      "votes": 58,
+      "playername": "Acki",
+      "votes": 1,
       "position": 2
     },
     {
-      "playername": "Fargram",
-      "votes": 53,
+      "playername": "DARVIN",
+      "votes": 1,
       "position": 3
-    },
-    {
-      "playername": "Strigo",
-      "votes": 49,
-      "position": 4
-    },
-    {
-      "playername": "TigarCRO",
-      "votes": 43,
-      "position": 5
-    },
-    {
-      "playername": "Acki",
-      "votes": 35,
-      "position": 6
-    },
-    {
-      "playername": "Abusarah",
-      "votes": 31,
-      "position": 7
-    },
-    {
-      "playername": "SLAYER (Turbo)",
-      "votes": 30,
-      "position": 8
-    },
-    {
-      "playername": "Geer2",
-      "votes": 22,
-      "position": 9
-    },
-    {
-      "playername": "MOMA",
-      "votes": 10,
-      "position": 10
-    },
-    {
-      "playername": "MV_DieTigerEnte",
-      "votes": 8,
-      "position": 11
-    },
-    {
-      "playername": "Dragev",
-      "votes": 7,
-      "position": 12
-    },
-    {
-      "playername": "Bishop",
-      "votes": 5,
-      "position": 13
-    },
-    {
-      "playername": "Madviking",
-      "votes": 5,
-      "position": 14
-    },
-    {
-      "playername": "UncB",
-      "votes": 3,
-      "position": 15
-    },
-    {
-      "playername": "Balanar",
-      "votes": 2,
-      "position": 16
-    },
-    {
-      "playername": "Hotte",
-      "votes": 2,
-      "position": 17
-    },
-    {
-      "playername": "76561199179258932",
-      "votes": 1,
-      "position": 18
-    },
-    {
-      "playername": "Eagle",
-      "votes": 1,
-      "position": 19
-    },
-    {
-      "playername": "gman0450",
-      "votes": 1,
-      "position": 20
-    },
-    {
-      "playername": "Peridus",
-      "votes": 1,
-      "position": 21
-    },
-    {
-      "playername": "Rexiper",
-      "votes": 1,
-      "position": 22
-    },
-    {
-      "playername": "STING",
-      "votes": 1,
-      "position": 23
-    },
-    {
-      "playername": "Striker GM",
-      "votes": 1,
-      "position": 24
-    },
-    {
-      "playername": "stug",
-      "votes": 1,
-      "position": 25
-    },
-    {
-      "playername": "Viking D. Mike",
-      "votes": 1,
-      "position": 26
     }
   ],
   "current_message_ids": [
@@ -140,5 +25,5 @@
   ],
   "current_message_id": "1551695390657749144",
   "previous_message_id": "1551704906409447445",
-  "last_updated": "2026-11-30T23:56:52.846913+01:00"
+  "last_updated": "2026-12-01T12:33:30.321687+01:00"
 }
