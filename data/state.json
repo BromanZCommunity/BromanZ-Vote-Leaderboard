@@ -2,12 +2,12 @@
   "current_month": "2026-12",
   "current_snapshot": [
     {
-      "playername": "Abusarah",
-      "votes": 5,
+      "playername": "DARVIN",
+      "votes": 6,
       "position": 1
     },
     {
-      "playername": "DARVIN",
+      "playername": "Abusarah",
       "votes": 5,
       "position": 2
     },
@@ -35,5 +35,5 @@
   ],
   "current_message_id": "1551695390657749144",
   "previous_message_id": "1551704906409447445",
-  "last_updated": "2026-12-05T14:43:50.953305+01:00"
+  "last_updated": "2026-12-05T22:33:24.745860+01:00"
 }
