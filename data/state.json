@@ -2,18 +2,18 @@
   "current_month": "2026-12",
   "current_snapshot": [
     {
-      "playername": "DARVIN",
+      "playername": "Acki",
       "votes": 8,
       "position": 1
     },
     {
-      "playername": "Acki",
-      "votes": 7,
+      "playername": "DARVIN",
+      "votes": 8,
       "position": 2
     },
     {
       "playername": "Strigo",
-      "votes": 7,
+      "votes": 8,
       "position": 3
     },
     {
@@ -32,12 +32,12 @@
       "position": 6
     },
     {
-      "playername": "Fargram",
-      "votes": 1,
+      "playername": "outlander",
+      "votes": 2,
       "position": 7
     },
     {
-      "playername": "outlander",
+      "playername": "Fargram",
       "votes": 1,
       "position": 8
     }
@@ -50,5 +50,5 @@
   ],
   "current_message_id": "1551695390657749144",
   "previous_message_id": "1551704906409447445",
-  "last_updated": "2026-12-11T17:59:10.455457+01:00"
+  "last_updated": "2026-12-12T09:40:30.730929+01:00"
 }
