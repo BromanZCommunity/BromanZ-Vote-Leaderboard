@@ -3,7 +3,7 @@
   "current_snapshot": [
     {
       "playername": "Acki",
-      "votes": 10,
+      "votes": 11,
       "position": 1
     },
     {
@@ -22,13 +22,13 @@
       "position": 4
     },
     {
-      "playername": "SLAYER (Turbo)",
-      "votes": 4,
+      "playername": "MadViking",
+      "votes": 5,
       "position": 5
     },
     {
-      "playername": "MadViking",
-      "votes": 2,
+      "playername": "SLAYER (Turbo)",
+      "votes": 4,
       "position": 6
     },
     {
@@ -50,5 +50,5 @@
   ],
   "current_message_id": "1551695390657749144",
   "previous_message_id": "1551704906409447445",
-  "last_updated": "2026-12-13T14:51:30.121204+01:00"
+  "last_updated": "2026-12-14T05:48:16.193787+01:00"
 }
