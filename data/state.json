@@ -32,18 +32,18 @@
       "position": 6
     },
     {
-      "playername": "Dragev",
-      "votes": 4,
+      "playername": "outlander",
+      "votes": 5,
       "position": 7
     },
     {
-      "playername": "outlander",
+      "playername": "Dragev",
       "votes": 4,
       "position": 8
     },
     {
       "playername": "Forest",
-      "votes": 3,
+      "votes": 4,
       "position": 9
     },
     {
@@ -57,14 +57,19 @@
       "position": 11
     },
     {
+      "playername": "T",
+      "votes": 2,
+      "position": 12
+    },
+    {
       "playername": "Fargram",
       "votes": 1,
-      "position": 12
+      "position": 13
     },
     {
       "playername": "Geer",
       "votes": 1,
-      "position": 13
+      "position": 14
     }
   ],
   "current_message_ids": [
@@ -75,5 +80,5 @@
   ],
   "current_message_id": "1551695390657749144",
   "previous_message_id": "1551704906409447445",
-  "last_updated": "2026-12-24T09:39:53.193866+01:00"
+  "last_updated": "2026-12-24T16:55:45.028126+01:00"
 }
