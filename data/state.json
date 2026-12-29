@@ -3,7 +3,7 @@
   "current_snapshot": [
     {
       "playername": "Acki",
-      "votes": 23,
+      "votes": 24,
       "position": 1
     },
     {
@@ -37,32 +37,32 @@
       "position": 7
     },
     {
-      "playername": "MadViking",
+      "playername": "Hupsn",
       "votes": 5,
       "position": 8
     },
     {
-      "playername": "Dragev",
-      "votes": 4,
+      "playername": "MadViking",
+      "votes": 5,
       "position": 9
     },
     {
-      "playername": "Hupsn",
+      "playername": "Dragev",
       "votes": 4,
       "position": 10
     },
     {
-      "playername": "T",
+      "playername": "McCroc",
       "votes": 3,
       "position": 11
     },
     {
-      "playername": "Luke",
-      "votes": 2,
+      "playername": "T",
+      "votes": 3,
       "position": 12
     },
     {
-      "playername": "McCroc",
+      "playername": "Luke",
       "votes": 2,
       "position": 13
     },
@@ -95,5 +95,5 @@
   ],
   "current_message_id": "1551695390657749144",
   "previous_message_id": "1551704906409447445",
-  "last_updated": "2026-12-29T04:38:13.000345+01:00"
+  "last_updated": "2026-12-29T12:39:21.028953+01:00"
 }
