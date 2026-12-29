@@ -8,12 +8,12 @@
     },
     {
       "playername": "Forest",
-      "votes": 20,
+      "votes": 21,
       "position": 2
     },
     {
       "playername": "outlander",
-      "votes": 12,
+      "votes": 14,
       "position": 3
     },
     {
@@ -32,13 +32,13 @@
       "position": 6
     },
     {
-      "playername": "SLAYER (Turbo)",
+      "playername": "Hupsn",
       "votes": 6,
       "position": 7
     },
     {
-      "playername": "Hupsn",
-      "votes": 5,
+      "playername": "SLAYER (Turbo)",
+      "votes": 6,
       "position": 8
     },
     {
@@ -53,7 +53,7 @@
     },
     {
       "playername": "McCroc",
-      "votes": 3,
+      "votes": 4,
       "position": 11
     },
     {
@@ -95,5 +95,5 @@
   ],
   "current_message_id": "1551695390657749144",
   "previous_message_id": "1551704906409447445",
-  "last_updated": "2026-12-29T12:39:21.028953+01:00"
+  "last_updated": "2026-12-29T20:08:45.999797+01:00"
 }
