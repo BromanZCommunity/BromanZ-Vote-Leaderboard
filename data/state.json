@@ -3,13 +3,28 @@
   "current_snapshot": [
     {
       "playername": "SLAYER (Turbo)",
-      "votes": 2,
+      "votes": 4,
       "position": 1
     },
     {
       "playername": "DARVIN",
       "votes": 1,
       "position": 2
+    },
+    {
+      "playername": "Forest",
+      "votes": 1,
+      "position": 3
+    },
+    {
+      "playername": "outlander",
+      "votes": 1,
+      "position": 4
+    },
+    {
+      "playername": "toni",
+      "votes": 1,
+      "position": 5
     }
   ],
   "current_message_ids": [
@@ -20,5 +35,5 @@
   ],
   "current_message_id": "1551695390657749144",
   "previous_message_id": "1551704906409447445",
-  "last_updated": "2027-01-01T04:12:27.009722+01:00"
+  "last_updated": "2027-01-01T12:19:50.040291+01:00"
 }
