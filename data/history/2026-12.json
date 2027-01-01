@@ -1,0 +1,93 @@
+{
+  "month": "2026-12",
+  "title": "December 2026",
+  "archived_at": "2027-01-01T04:12:27.009722+01:00",
+  "players": [
+    {
+      "playername": "Acki",
+      "votes": 25,
+      "position": 1
+    },
+    {
+      "playername": "Forest",
+      "votes": 22,
+      "position": 2
+    },
+    {
+      "playername": "outlander",
+      "votes": 16,
+      "position": 3
+    },
+    {
+      "playername": "DARVIN",
+      "votes": 13,
+      "position": 4
+    },
+    {
+      "playername": "McCroc",
+      "votes": 8,
+      "position": 5
+    },
+    {
+      "playername": "Strigo",
+      "votes": 8,
+      "position": 6
+    },
+    {
+      "playername": "SLAYER (Turbo)",
+      "votes": 7,
+      "position": 7
+    },
+    {
+      "playername": "Abusarah",
+      "votes": 6,
+      "position": 8
+    },
+    {
+      "playername": "Hupsn",
+      "votes": 6,
+      "position": 9
+    },
+    {
+      "playername": "Dragev",
+      "votes": 5,
+      "position": 10
+    },
+    {
+      "playername": "MadViking",
+      "votes": 5,
+      "position": 11
+    },
+    {
+      "playername": "T",
+      "votes": 3,
+      "position": 12
+    },
+    {
+      "playername": "Luke",
+      "votes": 2,
+      "position": 13
+    },
+    {
+      "playername": "Fargram",
+      "votes": 1,
+      "position": 14
+    },
+    {
+      "playername": "Foxcry",
+      "votes": 1,
+      "position": 15
+    },
+    {
+      "playername": "Geer",
+      "votes": 1,
+      "position": 16
+    },
+    {
+      "playername": "toni",
+      "votes": 1,
+      "position": 17
+    }
+  ],
+  "total_votes": 130
+}
