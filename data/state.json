@@ -3,27 +3,27 @@
   "current_snapshot": [
     {
       "playername": "SLAYER (Turbo)",
-      "votes": 13,
+      "votes": 15,
       "position": 1
     },
     {
       "playername": "Redrose",
-      "votes": 4,
+      "votes": 7,
       "position": 2
     },
     {
-      "playername": "Geer",
-      "votes": 3,
+      "playername": "GS",
+      "votes": 5,
       "position": 3
     },
     {
-      "playername": "GS",
-      "votes": 3,
+      "playername": "Geer",
+      "votes": 4,
       "position": 4
     },
     {
       "playername": "McCroc",
-      "votes": 2,
+      "votes": 3,
       "position": 5
     },
     {
@@ -60,5 +60,5 @@
   ],
   "current_message_id": "1551695390657749144",
   "previous_message_id": "1551704906409447445",
-  "last_updated": "2027-01-02T07:58:30.439631+01:00"
+  "last_updated": "2027-01-02T15:21:13.149974+01:00"
 }
